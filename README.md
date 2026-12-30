@@ -1,5 +1,9 @@
 # Engineering Prd TDD Playbook Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 An engineering PRD TDD playbook skill for Muse AI that runs a pragmatic engineering playbook: PRD, vertical slices, test-driven development, and review.
 
 This engineering PRD TDD playbook is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable engineering PRD TDD playbook workflow instead of improvising each time.
